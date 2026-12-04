@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="uz">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Mazza Food</title>
+  <link rel="stylesheet" href="style (9).css">
+</head>
+
+<body>
+  <header>
+    <a class="logo" href="#home">🍔 Mazza<span>Food</span></a>
+    <nav><a href="#menu" data-t="menu"></a><a href="#combo" data-t="combo"></a><a href="#about" data-t="about"></a><a
+        href="#reviews" data-t="reviews"></a><a href="#contact" data-t="contact"></a></nav>
+    <div class="tools">
+      <button data-lang="uz">UZ</button><button data-lang="ru">RU</button><button data-lang="en">EN</button>
+      <button id="theme" aria-label="theme">🌓</button>
+      <button id="cartBtn" aria-label="cart"><svg width="28" height="28" viewBox="0 0 24 24" fill="none"
+          stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M2 3h3l3 12h10l3-8H6" />
+          <circle cx="9" cy="20" r="1.5" />
+          <circle cx="17" cy="20" r="1.5" />
+        </svg><b id="count">0</b></button>
+    </div>
+  </header>
+  <main>
+    <section id="home" class="hero">
+      <div>
+        <h1 data-t="slogan"></h1>
+        <p data-t="intro"></p><a class="btn" href="#menu" data-t="order"></a>
+      </div>
+      <img id="heroImg" alt="Burger">
+    </section>
+    <section id="menu">
+      <h2 data-t="menu"></h2>
+      <input id="search" type="search">
+      <div id="filters"></div>
+      <div id="products" class="grid"></div>
+    </section>
+    <section id="combo">
+      <h2 data-t="combo"></h2>
+      <div id="combos" class="grid"></div>
+    </section>
+    <section id="about">
+      <h2 data-t="about"></h2>
+      <p data-t="aboutText"></p>
+    </section>
+    <section id="reviews">
+      <h2 data-t="reviews"></h2>
+      <form id="review">
+        <input id="rName" maxlength="40" required>
+        <select id="rStars" aria-label="stars">
+          <option value="5">★★★★★</option>
+          <option value="4">★★★★</option>
+          <option value="3">★★★</option>
+          <option value="2">★★</option>
+          <option value="1">★</option>
+        </select>
+        <textarea id="rText" rows="3" maxlength="300" required></textarea>
+        <button class="btn" data-t="rSend"></button>
+      </form>
+      <p><small data-t="rNote"></small></p>
+      <div id="list"></div>
+    </section>
+    <section id="contact">
+      <h2 data-t="contact"></h2>
+      <p>👤 Mamasoliyev Muhammadaziz</p>
+      <p>📞 <a href="tel:+998883528838">+998 88 352 88 38</a></p>
+      <p>🕙 10:00 – 23:00</p>
+    </section>
+  </main>
+  <footer>
+    <p>© 2026 Mazza Food · Mamasoliyev Muhammadaziz</p>
+    <details>
+      <summary data-t="credits"></summary>
+      <div id="credits"></div>
+    </details>
+  </footer>
+  <aside id="cart" hidden>
+    <button id="close" aria-label="close">✕</button>
+    <h2 data-t="cart"></h2>
+    <p class="warn">⚠️ <span data-t="warn"></span></p>
+    <div id="items"></div>
+    <h3><span data-t="total"></span>: <span id="total"></span></h3>
+    <button type="button" class="btn" id="checkout" data-t="order"></button>
+    <form id="form" hidden>
+      <label for="fName" data-t="lName"></label>
+      <input id="fName" name="name" required>
+      <label for="phone" data-t="lPhone"></label>
+      <label class="phone"><span>+998</span><input id="phone" name="phone" type="tel" inputmode="numeric"
+          autocomplete="tel-national" pattern="\d{2} \d{3} \d{2} \d{2}" required></label>
+      <label for="fAddr" data-t="lAddr"></label>
+      <textarea id="fAddr" name="address" rows="3" required></textarea>
+      <label for="fNote" data-t="lNote"></label>
+      <textarea id="fNote" name="note" rows="2" maxlength="300"></textarea>
+      <button class="btn" data-t="send"></button>
+    </form>
+    <p id="msg" role="status"></p>
+  </aside>
+  <div id="done" hidden role="alert">
+    <div>
+      <div class="tick">✓</div>
+      <h2 data-t="ok"></h2>
+      <p data-t="done"></p>
+    </div>
+  </div>
+  <div id="toast" role="status"></div>
+  <script src="script (8).js"></script>
+</body>
+
+</html>
